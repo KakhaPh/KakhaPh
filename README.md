@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kakha-phutkaradze.web.app/">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Software%20Developer&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Test%20Automation&descSize=18&descAlignY=58&animation=fadeIn" alt="Software Developer" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Software%20Developer&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Development%20%E2%80%A2%20Mobile%20Test%20Automation&descSize=16&descAlignY=58&animation=fadeIn" alt="Software Developer" width="100%" />
   </a>
 </p>
 
