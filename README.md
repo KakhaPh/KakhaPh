@@ -1,9 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kakha%20Phutkaradze&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Kakha Phutkaradze" width="100%" />
+  <a href="https://kakha-phutkaradze.web.app/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Software%20Developer&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Test%20Automation&descSize=18&descAlignY=58&animation=fadeIn" alt="Software Developer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+Test+Automation+Engineer;Learning+Android+Development" alt="Roles" />
+  <a href="https://kakha-phutkaradze.web.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=600&lines=Building+full-stack+web+applications;Automating+Android+%26+iOS+testing;Writing+clean%2C+testable+code;Learning+Android+development" alt="What I do" />
+  </a>
 </p>
 
 <p align="center">
@@ -76,5 +80,7 @@ Mobile test automation for **Android** and **iOS**, from cross-platform suites t
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="" width="100%" />
+  <a href="https://kakha-phutkaradze.web.app/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Portfolio" width="100%" />
+  </a>
 </p>
