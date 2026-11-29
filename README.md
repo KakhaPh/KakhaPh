@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=600&lines=Software+Developer+%40+European+University;Test+Automation+Engineer+%40+TBC;Freelance+Full-Stack+Web+Developer;Learning+Android+Development" alt="Roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=600&lines=Software+Developer;Full-Stack+Web+Developer;Mobile+Test+Automation+Engineer;Learning+Android+Development" alt="Roles" />
 </p>
 
 <p align="center">
@@ -16,22 +16,22 @@
 
 ### 👋 About Me
 
-I'm a software developer from **Tbilisi, Georgia**. I build web applications, deliver projects for clients as a freelancer, and automate testing for banking mobile apps at TBC. Working as both a developer and a quality engineer means I write code that's easy to test, and I test with a clear idea of how code breaks.
+I'm a software developer from **Tbilisi, Georgia**. I build full-stack web applications and automate testing for Android and iOS apps. Working as both a developer and a quality engineer means I write code that's easy to test, and I test with a clear idea of how code breaks.
 
 ```kotlin
 class Kakha : SoftwareDeveloper() {
 
     val location = "Tbilisi, Georgia 🇬🇪"
 
-    val currentRoles = listOf(
-        Role("Software Developer",            at = "European University"),
-        Role("Test Automation Engineer (QE)", at = "TBC"),
-        Role("Full-Stack Web Developer",      at = "Freelance")
+    val roles = listOf(
+        "Software Developer",
+        "Full-Stack Web Developer",
+        "Test Automation Engineer (Mobile QE)"
     )
 
     val education = "B.Sc. Information Technologies, European University"
     val exchange  = "Daugavpils University, Latvia"
-    val learning  = "Android Development @ TBC IT Academy"
+    val learning  = "Android Development"
 
     fun motto() = "Build it. Ship it. Test it."
 }
@@ -60,16 +60,6 @@ Mobile test automation for **Android** and **iOS**, from cross-platform suites t
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/XCUITest-000000?style=for-the-badge&logo=apple&logoColor=white" alt="XCUITest" />
   <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
-</p>
-
-<br>
-
-### 🚀 Open for Freelance
-
-Need a website, web app, admin panel or API? I build web projects end to end, from design to deployment.
-
-<p align="center">
-  <a href="mailto:kk.phutkaradze@gmail.com"><img src="https://img.shields.io/badge/Let's%20work%20together-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's work together" /></a>
 </p>
 
 <br>
